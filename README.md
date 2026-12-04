@@ -7,3 +7,7 @@ GitHub-Repo [HenryJobst/workbench-website](https://github.com/HenryJobst/workben
 GitHub Pages ausliefert (`https://henryjobst.github.io/workbench-website/`).
 
 Statische Seite, kein eigenes Backend.
+
+Die Domain `mergewarden.de` liefert seit dem 2026-12-04 das öffentliche Repository
+[HenryJobst/mergewarden-releases](https://github.com/HenryJobst/mergewarden-releases) aus (Ordner `site/`).
+Dieses Projekt trägt sie nicht mehr; eine Datei `CNAME` darf hier nicht wieder entstehen.
